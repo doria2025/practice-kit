@@ -4,6 +4,8 @@
 
 **[打开练习工坊 ↗](https://doria2025.github.io/practice-kit/)**　·　[下载单文件版](https://github.com/doria2025/practice-kit/raw/refs/heads/main/index.html)
 
+快速开始　[会议纪要](https://doria2025.github.io/practice-kit/#meeting) · [口播改写](https://doria2025.github.io/practice-kit/#script) · [概念讲解](https://doria2025.github.io/practice-kit/#explain) · [自定义任务](https://doria2025.github.io/practice-kit/#custom)
+
 ![练习工坊界面，左边填写素材，右边预览任务单](preview.png)
 
 ## 用 20 分钟试一节课
