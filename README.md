@@ -1,16 +1,57 @@
-# 练习工坊 · Practice Kit
+# 且曼学院 · 练习工坊
 
-把一个真实任务变成课堂任务单、AI 提示词和验收清单。适合带 AI 入门课、团队培训或自学。
+**第一遍能跟着做，第二遍能自己做吗？** 选一个场景，自己先做一次判断，再把 AI 的答案拿来对照。任务单末尾有一道变式题，换个条件再试一次。
 
-**[打开练习工坊 ↗](https://doria2025.github.io/practice-kit/)**　·　[下载单文件版](https://github.com/doria2025/practice-kit/raw/refs/heads/main/index.html)
+[**打开练习工坊 ↗**](https://doria2025.github.io/practice-kit/)　·　[用自己的任务练习](https://doria2025.github.io/practice-kit/#custom)　·　[下载单文件版](https://github.com/doria2025/practice-kit/raw/refs/heads/main/index.html)
 
-快速开始　[会议纪要](https://doria2025.github.io/practice-kit/#meeting) · [口播改写](https://doria2025.github.io/practice-kit/#script) · [概念讲解](https://doria2025.github.io/practice-kit/#explain) · [自定义任务](https://doria2025.github.io/practice-kit/#custom)
+![练习工坊的学员访谈示例](preview.png)
 
-![练习工坊界面，左边填写素材，右边预览任务单](preview.png)
+## 三道工作里的题
+
+### [剪一段学员访谈](https://doria2025.github.io/practice-kit/#interview)
+
+五段原话只能留三段。先把想留的段号写下来，再看 AI 怎么选。两个人可以有不同的剪法，先听听剪完之后的话还是不是原来的意思。
+
+<details>
+<summary>看看一种剪法</summary>
+
+试试 C、D、E。先让观众知道这是给家里的店拍视频，再听见父亲那句“别拍我”，最后才讲自己的改变。保留“还剪得挺慢”，能让观众听出这个人刚开始有了自己的判断。
+
+删去 C 以后，“我爸”和“我们家”突然出现，听众可能猜不到拍的是什么。把两版都念出来，听听差别。
+
+</details>
+
+### [和老师一起磨课](https://doria2025.github.io/practice-kit/#lesson)
+
+第一次给学员完整提示词，第二次只给一份带有待定信息的活动通知。请他独立写口播，再解释为什么有些信息没说。
+
+<details>
+<summary>试评一条作业</summary>
+
+“本周六，带上旧物来社区吧！”听起来顺口，日期却错了。改到周六只是提议，原计划还是周日。地点没定，也不能编一个。追问学员从哪句话得出这个判断，比问一句“学会了吗”更容易看出他卡在哪儿。
+
+</details>
+
+### [把课堂反馈整理成下周的改课计划](https://doria2025.github.io/practice-kit/#feedback)
+
+把归纳交给 AI，把改课决定留给老师。对照原话，挑出下周最值得验证的一件事。
+
+<details>
+<summary>看一个可验证的改法</summary>
+
+02 嫌快，03 嫌慢，单凭这两条无法判断全班希望怎么调整。01 和 04 都提到换素材后卡住。下周可以在示范后撤掉提示词，给一份新素材，请大家独立写出第一条指令，记录有多少人能写清任务和限制条件。
+
+</details>
+
+## 更多练习
+
+[会议纪要](https://doria2025.github.io/practice-kit/#meeting) · [口播改写](https://doria2025.github.io/practice-kit/#script) · [概念讲解](https://doria2025.github.io/practice-kit/#explain)
+
+以上均为模拟素材。修改任务或素材后，页面会切换到通用练习步骤和验收清单。
 
 ## 用 20 分钟试一节课
 
-打开「会议纪要」示例，先别急着把记录交给 AI。
+打开[「会议纪要」示例](https://doria2025.github.io/practice-kit/#meeting)，先别急着把记录交给 AI。
 
 1. **读材料，4 分钟。** 找出谁答应做什么，哪些事还没定。
 2. **做初稿，10 分钟。** 复制「AI 提示词」到自己常用的 AI 工具。把结果与原文对照，要求它改掉一处偏差。
