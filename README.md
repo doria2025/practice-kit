@@ -1,10 +1,17 @@
-# 且曼学院 · 练习工坊
+# 且曼学院 · 练习工坊与分享会
 
-练习工坊是面向教师、培训团队和自主学习者的 AI 实训工具。选择练习场景与时长，即可生成课堂任务单、AI 提示词和验收清单。每份任务单均附一道拓展题，用于检验学员能否将所学方法应用到新场景。
+[**练习工坊 ↗**](https://doria2025.github.io/practice-kit/)　·　[且曼分享会](https://doria2025.github.io/practice-kit/#talks)　·　[教师备课](https://doria2025.github.io/practice-kit/#prepare)　·　[下载单文件版](https://github.com/doria2025/practice-kit/raw/refs/heads/main/index.html)
 
-[**在线使用 ↗**](https://doria2025.github.io/practice-kit/)　·　[自定义任务](https://doria2025.github.io/practice-kit/#custom)　·　[下载单文件版](https://github.com/doria2025/practice-kit/raw/refs/heads/main/index.html)
+从六项模拟任务中任选一项，独立完成选段、判断或组稿。页面会根据选择实时生成作品预览。提交后可查看规则反馈、记录判断依据，下载练习记录，或复制提示词交给常用 AI 工具复核。
 
-![练习工坊的学员访谈示例](preview.png)
+![练习工坊与分享会目录](preview.png)
+
+## 且曼分享会
+
+- **上海场 · [因祸为福，转败为功](https://doria2025.github.io/practice-kit/#talks/shanghai)**　从工具停服的情境出发，讨论团队怎样保留可复用的工作方法。[查看演讲原页 ↗](https://fan-cui-ruo.pages.dev/)
+- **河北大学场 · [AI 是这一代人的黄河改道](https://doria2025.github.io/practice-kit/#talks/hebei)**　通过校园海报的验收场景，讨论技术变化下的专业判断。提供主题导读和配套练习。
+
+两场均可在浏览器中完成情境判断并下载复盘笔记。
 
 ## 实训项目与教学示例
 
@@ -73,12 +80,18 @@
 
 其他练习包括 [口播改写](https://doria2025.github.io/practice-kit/#script) 和 [概念讲解](https://doria2025.github.io/practice-kit/#explain)。
 
-## 自定义与导出
+## 教师备课与导出
+
+从练习页进入「用这道题备课」，或直接[自定义任务](https://doria2025.github.io/practice-kit/#custom)。
 
 填写任务、学习者、脱敏素材和交付要求，选择 10、20、30 或 45 分钟。修改预设内容后，页面会切换到通用练习步骤和验收清单。支持复制单项内容、导出整份 TXT 和打印。
 
 ## 运行方式与隐私
 
-下载 `index.html` 后可直接用浏览器打开，无需安装依赖或配置密钥。工具在本地按模板组合内容，不调用 AI 模型，不上传输入，也不保存草稿。切换模板或刷新前请先导出。向其他 AI 服务发送素材前，请先检查并移除敏感信息。
+下载 `index.html` 后可直接用浏览器打开。无需安装依赖或配置密钥，在线演讲原页需联网访问。
+
+- 工坊使用本地规则反馈，不调用 AI 模型，不上传作答或备课内容。对开放问题不自动评分。
+- 浏览器允许时，本地仅保存已完成的练习编号，可在工坊首页清除。文字、选项和草稿仅保留在当前页面，刷新或关闭前请导出。
+- 使用外部 AI 服务复核前，请自行检查素材并移除敏感信息。
 
 [且曼学院 · AI 实战手册](https://github.com/doria2025)
